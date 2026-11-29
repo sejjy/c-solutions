@@ -1,6 +1,3 @@
-// Modify Programming Project 5 so that it uses qsort to sort the array of
-// pointers.
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
