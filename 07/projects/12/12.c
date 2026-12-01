@@ -12,22 +12,10 @@ int main(void)
 
 	while ((ch = getchar()) != '\n') {
 		switch (ch) {
-			case '+':
-				scanf("%f", &next);
-				value += next;
-				break;
-			case '-':
-				scanf("%f", &next);
-				value -= next;
-				break;
-			case '*':
-				scanf("%f", &next);
-				value *= next;
-				break;
-			case '/':
-				scanf("%f", &next);
-				value /= next;
-				break;
+			case '+': scanf("%f", &next); value += next; break;
+			case '-': scanf("%f", &next); value -= next; break;
+			case '*': scanf("%f", &next); value *= next; break;
+			case '/': scanf("%f", &next); value /= next; break;
 			default:
 				break;
 		}

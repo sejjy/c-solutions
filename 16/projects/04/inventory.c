@@ -184,6 +184,6 @@ void print(void)
 	       "Quantity on Hand\n");
 	for (i = 0; i < num_parts; i++)
 		printf("%11d   %-25s   %10.2f   %16d\n",
-				inventory[i].number, inventory[i].name, inventory[i].price,
-				inventory[i].on_hand);
+		       inventory[i].number, inventory[i].name, inventory[i].price,
+		       inventory[i].on_hand);
 }

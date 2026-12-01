@@ -17,8 +17,7 @@ int main(void)
 		if (play_game()) {
 			wins++;
 			printf("\nYou win!\n");
-		}
-		else {
+		} else {
 			losses++;
 			printf("\nYou lose!\n");
 		}

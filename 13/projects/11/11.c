@@ -12,7 +12,7 @@ int main(void)
 	fgets(sentence, sizeof(sentence), stdin);
 
 	printf("Average word length: %.1lf\n",
-			compute_average_word_length(sentence));
+	       compute_average_word_length(sentence));
 
 	return 0;
 }

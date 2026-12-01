@@ -154,5 +154,5 @@ void print(const struct part inventory[], int num_parts)
 	printf("Part Number   Part Name                   Quantity on Hand\n");
 	for (i = 0; i < num_parts; i++)
 		printf("%11d   %-25s   %16d\n",
-				inventory[i].number, inventory[i].name, inventory[i].on_hand);
+		       inventory[i].number, inventory[i].name, inventory[i].on_hand);
 }

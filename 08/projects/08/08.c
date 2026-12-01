@@ -30,7 +30,7 @@ int main(void)
 		average = total / QUIZZES;
 
 		printf("Total and average scores for student %d: %3d %3d\n", i + 1,
-				total, average);
+		       total, average);
 	}
 
 	int high, low;
@@ -57,7 +57,7 @@ int main(void)
 		average = total / STUDENTS;
 
 		printf("Average, high, and low scores for quiz %d: %3d %3d %3d\n",
-				i + 1, average, high, low);
+		       i + 1, average, high, low);
 	}
 
 	return 0;

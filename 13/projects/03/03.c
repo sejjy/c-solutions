@@ -1,4 +1,5 @@
 /* Deals a random hand of cards */
+
 #include <stdbool.h> /* C99 only */
 #include <stdio.h>
 #include <stdlib.h>

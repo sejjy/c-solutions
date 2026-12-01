@@ -26,7 +26,7 @@ int main(void)
 		printf("Enter an RPN expression: ");
 		fgets(expression, sizeof(expression), stdin);
 		printf("Value of expression: %d\n",
-				evaluate_RPN_expression(expression));
+		       evaluate_RPN_expression(expression));
 		make_empty();
 	}
 

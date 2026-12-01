@@ -6,7 +6,7 @@ int main(void)
 
 	printf("Enter ISBN: ");
 	scanf("%d-%d-%d-%d-%d",
-	       &gs1_prefix, &group_id, &publisher_code, &item_number, &check_digit);
+	      &gs1_prefix, &group_id, &publisher_code, &item_number, &check_digit);
 
 	printf("GS1 prefix: %d\n", gs1_prefix);
 	printf("Group identifier: %d\n", group_id);

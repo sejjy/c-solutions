@@ -22,18 +22,18 @@ int main(void)
 	switch (compare_dates(d1, d2)) {
 		case -1:
 			printf("%d/%d/%d is earlier than %d/%d/%d\n",
-					d1.month, d1.day, d1.year,
-					d2.month, d2.day, d2.year);
+			       d1.month, d1.day, d1.year,
+			       d2.month, d2.day, d2.year);
 			break;
 		case  1:
 			printf("%d/%d/%d is later than %d/%d/%d\n",
-					d1.month, d1.day, d1.year,
-					d2.month, d2.day, d2.year);
+			       d1.month, d1.day, d1.year,
+			       d2.month, d2.day, d2.year);
 			break;
 		default:
 			printf("%d/%d/%d and %d/%d/%d are the same\n",
-					d1.month, d1.day, d1.year,
-					d2.month, d2.day, d2.year);
+			       d1.month, d1.day, d1.year,
+			       d2.month, d2.day, d2.year);
 			break;
 	}
 

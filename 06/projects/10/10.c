@@ -19,7 +19,7 @@ int main(void)
 	}
 	
 	printf("\n%.2d/%.2d/%.2d is the earliest date\n",
-	        ((earliest / 100) % 100), (earliest % 100), (earliest / 10000));
+	       ((earliest / 100) % 100), (earliest % 100), (earliest / 10000));
 
 	return 0;
 }

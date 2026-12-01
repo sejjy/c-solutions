@@ -42,9 +42,9 @@ int main(void)
 	if (a_hour > 12) a_hour -= 12;
 
 	printf("Closest departure time is %d:%02d %c.m., "
-			"arriving at %d:%02d %c.m.\n",
-			d_hour, d_minute, d_char,
-			a_hour, a_minute, a_char);
+	       "arriving at %d:%02d %c.m.\n",
+	       d_hour, d_minute, d_char,
+	       a_hour, a_minute, a_char);
 
 	return 0;
 }

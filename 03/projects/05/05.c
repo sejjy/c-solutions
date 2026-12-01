@@ -6,8 +6,8 @@ int main(void)
 
 	printf("Enter the numbers from 1 to 16 in any order: ");
 	scanf("%d%d%d%d%d%d%d%d%d%d%d%d%d%d%d%d",
-	       &i1, &i2, &i3, &i4, &i5, &i6, &i7, &i8,
-	       &i9, &i10, &i11, &i12, &i13, &i14, &i15, &i16);
+	      &i1, &i2, &i3, &i4, &i5, &i6, &i7, &i8,
+	      &i9, &i10, &i11, &i12, &i13, &i14, &i15, &i16);
 
 	printf("\n%2d %2d %2d %2d\n", i1, i2, i3, i4);
 	printf("%2d %2d %2d %2d\n", i5, i6, i7, i8);

@@ -25,12 +25,9 @@ int main(void)
 	for (int j = 0; j < i; j++) {
 		if (message[j] >= 'A' && message[j] <= 'Z') {
 			printf("%c", ((message[j] - 'A') + n) % LETTERS + 'A');
-		}
-		else
-		if (message[j] >= 'a' && message[j] <= 'z') {
+		} else if (message[j] >= 'a' && message[j] <= 'z') {
 			printf("%c", ((message[j] - 'a') + n) % LETTERS + 'a');
-		}
-		else {
+		} else {
 			printf("%c", message[j]);
 		}
 	}
